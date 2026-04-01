@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://buf3nmq27emhg"]
+
+[ext_resource type="Script" uid="uid://bmdmmudouox7e" path="res://autoloads/managers/projectile_manager.gd" id="1_x62ka"]
+[ext_resource type="Script" uid="uid://b45pyu2qu2dbg" path="res://autoloads/managers/task_manager.gd" id="4_vkp5m"]
+[ext_resource type="Script" uid="uid://cjvwkofeco2lf" path="res://autoloads/managers/scrap_manager.gd" id="5_kb4xj"]
+[ext_resource type="Script" uid="uid://drw7db82nihb8" path="res://autoloads/managers/asteroid_spawner.gd" id="7_2mh6p"]
+
+[node name="Main" type="Node2D" unique_id=1768422]
+
+[node name="ProjectileManager" type="Node2D" parent="." unique_id=1903669793]
+script = ExtResource("1_x62ka")
+
+[node name="TaskManager" type="Node" parent="." unique_id=742081810 groups=["task_manager"]]
+script = ExtResource("4_vkp5m")
+
+[node name="ScrapManager" type="Node2D" parent="." unique_id=391887688]
+script = ExtResource("5_kb4xj")
+
+[node name="AsteroidSpawner" type="Node2D" parent="." unique_id=1364743924]
+script = ExtResource("7_2mh6p")
+asteroid_scene = null
+spawn_area = null
+min_distance_from_planet = null
+max_asteroids = null
+spawn_batch = null
+spawn_interval = null
+max_spawn_attempts = null
+
+[node name="Asteroid" parent="." unique_id=344152405]
+position = Vector2(559, 96)
+
+[node name="Asteroid2" parent="." unique_id=1361064312]
+position = Vector2(758, 67)
+
+[node name="Asteroid4" parent="." unique_id=1193256365]
+position = Vector2(944, 251)
+
+[node name="Asteroid5" parent="." unique_id=425271484]
+position = Vector2(47, 605)
+
+[node name="Asteroid6" parent="." unique_id=106704578]
+position = Vector2(186, 393)
+
+[node name="Asteroid7" parent="." unique_id=140105006]
+position = Vector2(399, 540)
+
+[node name="Asteroid8" parent="." unique_id=1789788635]
+position = Vector2(205, 293)
+
+[node name="Asteroid9" parent="." unique_id=178229202]
+position = Vector2(432, 353)
+
+[node name="Asteroid3" parent="." unique_id=1261814145]
+position = Vector2(1007, 138)
+
+[node name="PlanetA" parent="." unique_id=743804714]
+position = Vector2(288, 95)
+
+[node name="PlanetB" parent="." unique_id=333356885]
+position = Vector2(823, 482)
+
+[node name="SmallSpacecraft" parent="." unique_id=451815733]
+position = Vector2(285, 428)
+
+[node name="SmallSpacecraft2" parent="." unique_id=1242672174]
+position = Vector2(95, 191)
+
+[node name="SmallSpacecraft3" parent="." unique_id=944789409]
+position = Vector2(954, 63)
+
+[node name="SmallSpacecraft4" parent="." unique_id=927668736]
+position = Vector2(954, 63)
+
+[node name="PlayerSmallSpacecraft" parent="." unique_id=1166444706]
+position = Vector2(521, 870)
+
+[node name="MediumGuard" parent="." unique_id=784237636]
+position = Vector2(320, 200)
+
+[node name="MediumPatrol" parent="." unique_id=1004690692]
+position = Vector2(1200, 300)
+
+[node name="MediumHostile" parent="." unique_id=1741749444]
+position = Vector2(1500, 700)
