@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://d3dcat7rpsol2"]
+
+[ext_resource type="Script" uid="uid://cr8opksakayky" path="res://entities/asteroid/asteroid.gd" id="1_8fgnb"]
+[ext_resource type="Texture2D" uid="uid://bnw2eqhaeagpp" path="res://assets/asteroid/explosion-frames.png" id="1_qmnva"]
+[ext_resource type="Texture2D" uid="uid://cdjimv746lwmg" path="res://assets/asteroid/asteroid.png" id="2_8fgnb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wjnho"]
+atlas = ExtResource("1_qmnva")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yh44e"]
+atlas = ExtResource("1_qmnva")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ib8rr"]
+atlas = ExtResource("1_qmnva")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y4r77"]
+atlas = ExtResource("1_qmnva")
+region = Rect2(288, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xdf8g"]
+atlas = ExtResource("1_qmnva")
+region = Rect2(384, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tin6b"]
+atlas = ExtResource("1_qmnva")
+region = Rect2(480, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mev15"]
+atlas = ExtResource("1_qmnva")
+region = Rect2(576, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0a41g"]
+atlas = ExtResource("1_qmnva")
+region = Rect2(672, 0, 96, 96)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_j74kq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wjnho")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yh44e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ib8rr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y4r77")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xdf8g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tin6b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mev15")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0a41g")
+}],
+"loop": false,
+"name": &"break",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_8fgnb")
+}],
+"loop": false,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4kxlf"]
+radius = 20.024984
+
+[node name="Asteroid" type="Area2D" unique_id=1361064312 groups=["asteroid"]]
+script = ExtResource("1_8fgnb")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1904703903]
+sprite_frames = SubResource("SpriteFrames_j74kq")
+animation = &"break"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=678103325]
+shape = SubResource("CircleShape2D_4kxlf")
