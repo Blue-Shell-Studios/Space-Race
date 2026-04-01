@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bx7w1olcnmlj2"]
+
+[ext_resource type="Script" uid="uid://bi0ug4j7s46f2" path="res://entities/spacecraft/medium/medium_hostile.gd" id="1_r2b5a"]
+[ext_resource type="Texture2D" uid="uid://by40mvef3n0ok" path="res://assets/spacecrafts/hostile.png" id="2_ms1ey"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_body"]
+radius = 40.04997
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sight"]
+radius = 240.0
+
+[node name="MediumHostile" type="Area2D" unique_id=671179659 groups=["hostile", "medium", "ship"]]
+script = ExtResource("1_r2b5a")
+
+[node name="Body" type="Sprite2D" parent="." unique_id=1253983801]
+rotation = -1.5707964
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_ms1ey")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=884712301]
+shape = SubResource("CircleShape2D_body")
+
+[node name="Sight" type="Area2D" parent="." unique_id=1067669196]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sight" unique_id=344340194]
+shape = SubResource("CircleShape2D_sight")

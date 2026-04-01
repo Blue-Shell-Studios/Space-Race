@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://6jlvrsxqeao"]
+
+[ext_resource type="Script" uid="uid://cfxot37pxbcw7" path="res://entities/spacecraft/medium/medium_patrol.gd" id="1_2c6cx"]
+[ext_resource type="Texture2D" uid="uid://icps86nyxjwd" path="res://assets/spacecrafts/patrol.png" id="2_a6gfy"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_body"]
+radius = 54.00926
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sight"]
+radius = 220.0
+
+[node name="MediumPatrol" type="Area2D" unique_id=954983840 groups=["friendly", "medium", "ship"]]
+script = ExtResource("1_2c6cx")
+
+[node name="Body" type="Sprite2D" parent="." unique_id=231589182]
+rotation = -1.5707964
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_a6gfy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=205036978]
+shape = SubResource("CircleShape2D_body")
+
+[node name="Sight" type="Area2D" parent="." unique_id=2013869020]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sight" unique_id=986917917]
+shape = SubResource("CircleShape2D_sight")
