@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dcg4fo7tbdf0g"]
+
+[ext_resource type="Script" uid="uid://dwc1fym4wmega" path="res://entities/planet/planet.gd" id="1_1v2w2"]
+
+[node name="Planet" type="Node2D" unique_id=1275536887 groups=["planet"]]
+script = ExtResource("1_1v2w2")
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1088224367]
+scale = Vector2(3, 3)
+color = Color(0.2, 0.6, 1, 1)
+polygon = PackedVector2Array(48, 0, 45, 18, 34, 34, 18, 45, 0, 48, -18, 45, -34, 34, -45, 18, -48, 0, -45, -18, -34, -34, -18, -45, 0, -48, 18, -45, 34, -34, 45, -18)
