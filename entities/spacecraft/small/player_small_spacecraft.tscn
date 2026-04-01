@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://b7cmm4i3l7v53"]
+
+[ext_resource type="Script" uid="uid://dg3r3jtl87ki" path="res://entities/spacecraft/small/player_small_spacecraft.gd" id="1_y2g3f"]
+[ext_resource type="Texture2D" uid="uid://cd6lyt71g8fjd" path="res://assets/spacecrafts/small-spacecraft.png" id="2_oa400"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oa400"]
+size = Vector2(60, 38)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_tractor"]
+radius = 140.0
+
+[node name="PlayerSmallSpacecraft" type="Area2D" unique_id=808335189 groups=["friendly", "player", "ship"]]
+script = ExtResource("1_y2g3f")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=141543997]
+rotation = -1.5707964
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_oa400")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1817723337]
+shape = SubResource("RectangleShape2D_oa400")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=832555206]
+
+[node name="Tractor" type="Area2D" parent="." unique_id=1668196983]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tractor" unique_id=1235981258]
+shape = SubResource("CircleShape2D_tractor")
