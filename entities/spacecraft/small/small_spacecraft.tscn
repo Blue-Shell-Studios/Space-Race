@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://6gljwvjyvqse"]
+
+[ext_resource type="Script" uid="uid://bsnebdl0hf6x6" path="res://entities/spacecraft/small/small_spaceship.gd" id="1_7gi1n"]
+[ext_resource type="Texture2D" uid="uid://cd6lyt71g8fjd" path="res://assets/spacecrafts/small-spacecraft.png" id="1_oa400"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oa400"]
+size = Vector2(60, 38)
+
+[node name="SmallSpacecraft" type="Area2D" unique_id=1242672174 groups=["ship", "passive"]]
+script = ExtResource("1_7gi1n")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1306560821]
+rotation = -1.5707964
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_oa400")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1049149670]
+shape = SubResource("RectangleShape2D_oa400")
